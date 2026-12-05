@@ -165,7 +165,5 @@ The interface displays:
 
 **Aditya Ingle**
 
-BE Computer Science & Engineering
 
-Pankaj Laddhad Institute of Technology and Management Studies
 
